@@ -27,9 +27,10 @@ def calculate_total_price(data):
     result = []   
     for book in data:      
         isbn = book[0]
-        quantity = book[-2]
-        price = book[-1]
+        quantity = book[3]
+        price = book[4]
         total = quantity * price
         result.append((isbn, total))
     return result
+
 #print(calculate_total_price(get_books('books.csv')))
